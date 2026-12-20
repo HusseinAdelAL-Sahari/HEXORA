@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="HEXORA Technology — فريق تقني متعدد التخصصات: هندسة البرمجيات، تقنية المعلومات، الأمن السيبراني، علوم البيانات والذكاء الاصطناعي."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="HEXORA Technology" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HEXORA Technology" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta
+      property="og:title"
+      content="HEXORA Technology | نصنع التقنية، ونبني المستقبل"
+    />
+    <meta
+      property="og:description"
+      content="HEXORA Technology — فريق تقني متعدد التخصصات: هندسة البرمجيات، تقنية المعلومات، الأمن السيبراني، علوم البيانات والذكاء الاصطناعي."
+    />
+    <meta name="theme-color" content="#101316" />
+    <title>HEXORA Technology | نصنع التقنية، ونبني المستقبل</title>
+    <link
+      rel="icon"
+      href="assets/images/logo/hexora-mark.svg"
+      type="image/svg+xml"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- أيقونات SVG مضمّنة (بدون JavaScript) -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="chrome-grad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F1F4F6" />
+          <stop offset=".45" stop-color="#C1CAD2" />
+          <stop offset="1" stop-color="#858F99" />
+        </linearGradient>
+      </defs>
+      <symbol id="logo" viewBox="0 0 100 100">
+        <path
+          fill="url(#chrome-grad)"
+          fill-rule="evenodd"
+          d="M50 5L89 27.5V72.5L50 95L11 72.5V27.5Z M34 34H44V46H56V26H66V70H56V54H44V70H34Z"
+        />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <polyline points="16 18 22 12 16 6" />
+        <polyline points="8 6 2 12 8 18" />
+      </symbol>
+      <symbol id="i-server" viewBox="0 0 24 24">
+        <rect x="2" y="2" width="20" height="8" rx="2" />
+        <rect x="2" y="14" width="20" height="8" rx="2" />
+        <path d="M6 6h.01M6 18h.01" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="m9 12 2 2 4-4" />
+      </symbol>
+      <symbol id="i-database" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="5" rx="9" ry="3" />
+        <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+        <path d="M3 12a9 3 0 0 0 18 0" />
+      </symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24">
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <rect x="9" y="9" width="6" height="6" />
+        <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M2 12h20" />
+        <path
+          d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        />
+      </symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24">
+        <polyline points="4 17 10 11 4 5" />
+        <line x1="12" y1="19" x2="20" y2="19" />
+      </symbol>
+      <symbol id="i-network" viewBox="0 0 24 24">
+        <rect x="16" y="16" width="6" height="6" rx="1" />
+        <rect x="2" y="16" width="6" height="6" rx="1" />
+        <rect x="9" y="2" width="6" height="6" rx="1" />
+        <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <polygon points="12 2 2 7 12 12 22 7 12 2" />
+        <polyline points="2 17 12 22 22 17" />
+        <polyline points="2 12 12 17 22 12" />
+      </symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24">
+        <rect x="2" y="3" width="20" height="14" rx="2" />
+        <path d="M8 21h8M12 17v4" />
+      </symbol>
+      <symbol id="i-branch" viewBox="0 0 24 24">
+        <line x1="6" y1="3" x2="6" y2="15" />
+        <circle cx="18" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M18 9a9 9 0 0 1-9 9" />
+      </symbol>
+      <symbol id="i-merge" viewBox="0 0 24 24">
+        <circle cx="18" cy="18" r="3" />
+        <circle cx="6" cy="6" r="3" />
+        <path d="M6 21V9a9 9 0 0 0 9 9" />
+      </symbol>
+      <symbol id="i-box" viewBox="0 0 24 24">
+        <path d="M21 8 12 3 3 8v8l9 5 9-5z" />
+        <path d="m3.3 7.5 8.7 5 8.7-5M12 22V12.5" />
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2 12s4-8 10-8 10 8 10 8-4 8-10 8-10-8-10-8z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="i-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <circle cx="12" cy="12" r="6" />
+        <circle cx="12" cy="12" r="2" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M19 12H5M12 19l-7-7 7-7" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m22 7-10 6L2 7" />
+      </symbol>
+    </svg>
+
+    <!-- A. الرأس والتنقل -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="HEXORA Technology — الرئيسية">
+          <svg class="brand-mark" aria-hidden="true" viewBox="0 0 100 100">
+            <use href="#logo" />
+          </svg>
+          <span class="brand-text"
+            ><strong>HEXORA</strong><small lang="en">TECHNOLOGY</small></span
+          >
+        </a>
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#specializations">التخصصات</a></li>
+            <li><a href="#team">الفريق</a></li>
+            <li><a href="#skills">المهارات</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#gallery">معرض الأعمال</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+          <!-- قائمة الهاتف: details + summary بدون JavaScript -->
+          <details class="nav-mobile">
+            <summary>
+              <span class="burger" aria-hidden="true"></span>القائمة
+            </summary>
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#about">من نحن</a></li>
+              <li><a href="#specializations">التخصصات</a></li>
+              <li><a href="#team">الفريق</a></li>
+              <li><a href="#skills">المهارات</a></li>
+              <li><a href="#projects">المشاريع</a></li>
+              <li><a href="#gallery">معرض الأعمال</a></li>
+              <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+          </details>
+          <a
+            class="lang-switch"
+            href="en.html"
+            lang="en"
+            hreflang="en"
+            aria-label="English version"
+            >EN</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- B. الواجهة الرئيسية -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Multidisciplinary Technology Team</span>
+            </p>
+            <h1 id="hero-title">
+              <span class="chrome-text">نصنع التقنية،</span><br />ونبني
+              المستقبل.
+            </h1>
+            <p class="hero-en" lang="en" dir="ltr">
+              Building Technology. Shaping Tomorrow.
+            </p>
+            <p class="hero-lead">
+              نحن <strong>HEXORA Technology</strong>، فريق تقني
+              <mark>متعدد التخصصات</mark> يجمع بين هندسة البرمجيات وتقنية
+              المعلومات والأمن السيبراني وعلوم البيانات والذكاء الاصطناعي،
+              لتحويل الأفكار إلى حلول رقمية ذات قيمة.
+            </p>
+            <p class="slogan" lang="en" dir="ltr">
+              <span>WE BUILD.</span> <span>WE SECURE.</span>
+              <span>WE INNOVATE.</span>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects"
+                >اكتشف مشاريعنا
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+              <a class="btn btn-ghost" href="#team">تعرف على الفريق</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="emblem" aria-hidden="true">
+              <span class="ring"></span><span class="ring"></span
+              ><span class="ring"></span>
+              <svg viewBox="0 0 100 100"><use href="#logo" /></svg>
+            </div>
+            <ul class="domain-chips" aria-label="مجالات الفريق">
+              <li>Software Engineering</li>
+              <li>Information Technology</li>
+              <li>Cybersecurity</li>
+              <li>Data Science</li>
+              <li>Artificial Intelligence</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. من نحن -->
+      <section class="section alt" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow"><span lang="en" dir="ltr">About HEXORA</span></p>
+            <h2 id="about-title">
+              فريق واحد، <span class="chrome-text">خمسة مجالات تقنية</span>
+            </h2>
+            <p>
+              يؤمن الفريق بأن الجمع بين التخصصات المختلفة يتيح بناء حلول تقنية
+              أكثر تكاملًا وابتكارًا.
+            </p>
+          </header>
+
+          <div class="about-grid">
+            <div class="faq">
+              <details class="qa" open>
+                <summary>من نحن؟</summary>
+                <p>
+                  <strong>HEXORA Technology</strong> فريق تقني متعدد التخصصات
+                  يجمع بين مجموعة من المجالات التقنية لبناء حلول رقمية مبتكرة،
+                  وتطوير الأنظمة، ومعالجة التحديات التقنية باستخدام المعرفة
+                  والمهارات المتنوعة.
+                </p>
+              </details>
+              <details class="qa">
+                <summary>ماذا نقدم؟</summary>
+                <p>
+                  حلولًا رقمية مبتكرة، وتطويرًا للأنظمة، ومعالجةً للتحديات
+                  التقنية عبر مشاريع عملية تجمع بين البرمجيات والأمن السيبراني
+                  والبيانات والذكاء الاصطناعي.
+                </p>
+              </details>
+              <details class="qa">
+                <summary>كيف نفكر؟</summary>
+                <p>
+                  نؤمن بأن <em>تكامل التخصصات</em> يصنع حلولًا أفضل؛ فنوظف
+                  المعرفة التقنية والعمل الجماعي لتحويل الفكرة إلى مشروع عملي
+                  قابل للتشغيل.
+                </p>
+              </details>
+              <details class="qa">
+                <summary>ما الذي يميزنا؟</summary>
+                <p>
+                  اجتماع خمسة مجالات تقنية داخل فريق واحد، وأعمال فعلية يمكن
+                  مشاهدتها: منصة <strong>CYRO</strong> العاملة للأمن السيبراني،
+                  ونظام <strong>UniFlow</strong> الجامعي الذي يُطوَّر كمشروع
+                  تخرج.
+                </p>
+              </details>
+            </div>
+
+            <aside class="about-aside" aria-labelledby="aside-title">
+              <h3 id="aside-title">مجالات الفريق</h3>
+              <ol>
+                <li>Software Engineering</li>
+                <li>Information Technology</li>
+                <li>Cybersecurity</li>
+                <li>Data Science</li>
+                <li>Artificial Intelligence</li>
+              </ol>
+              <hr />
+              <p lang="en" dir="ltr">
+                <strong>WE BUILD. WE SECURE. WE INNOVATE.</strong>
+              </p>
+            </aside>
+          </div>
+
+          <div class="vm-grid">
+            <article class="card">
+              <h3>
+                <span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-eye" /></svg></span
+                >الرؤية
+              </h3>
+              <p>
+                أن نكون فريقًا تقنيًا قادرًا على تطوير حلول رقمية مبتكرة تجمع
+                بين مختلف التخصصات التقنية.
+              </p>
+            </article>
+            <article class="card">
+              <h3>
+                <span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-target" /></svg></span
+                >الرسالة
+              </h3>
+              <p>
+                توظيف المعرفة التقنية والعمل الجماعي لبناء مشاريع عملية تساهم في
+                معالجة التحديات وتحسين التجارب الرقمية.
+              </p>
+            </article>
+          </div>
+
+          <ul class="values" aria-label="قيم الفريق">
+            <li><strong>Innovation</strong><span>الابتكار</span></li>
+            <li><strong>Collaboration</strong><span>التعاون</span></li>
+            <li><strong>Quality</strong><span>الجودة</span></li>
+            <li><strong>Security</strong><span>الأمان</span></li>
+            <li>
+              <strong>Continuous Learning</strong><span>التعلم المستمر</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- D. التخصصات -->
+      <section
+        class="section"
+        id="specializations"
+        aria-labelledby="spec-title"
+      >
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Our Specializations</span>
+            </p>
+            <h2 id="spec-title">تخصصات الفريق</h2>
+          </header>
+          <div class="spec-grid">
+            <article class="card spec">
+              <span class="num" aria-hidden="true">01</span>
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true"><use href="#i-code" /></svg
+              ></span>
+              <h3>Software Engineering</h3>
+              <p>
+                هندسة البرمجيات: تحليل المتطلبات وتصميم الأنظمة وتطوير برمجيات
+                منظمة قابلة للتطوير والصيانة.
+              </p>
+            </article>
+            <article class="card spec">
+              <span class="num" aria-hidden="true">02</span>
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-server" /></svg
+              ></span>
+              <h3>Information Technology</h3>
+              <p>
+                تقنية المعلومات: إدارة الأنظمة والشبكات والبنية التقنية التي
+                تعمل عليها الحلول الرقمية.
+              </p>
+            </article>
+            <article class="card spec">
+              <span class="num" aria-hidden="true">03</span>
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-shield" /></svg
+              ></span>
+              <h3>Cybersecurity</h3>
+              <p>
+                الأمن السيبراني: حماية الأنظمة والشبكات ومراقبة المخاطر الأمنية
+                والدفاع الرقمي.
+              </p>
+            </article>
+            <article class="card spec">
+              <span class="num" aria-hidden="true">04</span>
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-database" /></svg
+              ></span>
+              <h3>Data Science</h3>
+              <p>
+                علوم البيانات: جمع البيانات وتحليلها لاستخلاص المعرفة ودعم
+                القرارات.
+              </p>
+            </article>
+            <article class="card spec">
+              <span class="num" aria-hidden="true">05</span>
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true"><use href="#i-cpu" /></svg
+              ></span>
+              <h3>Artificial Intelligence</h3>
+              <p>
+                الذكاء الاصطناعي: توظيف التقنيات الذكية لبناء حلول أكثر ذكاءً
+                وتفاعلًا.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. قيادة الفريق -->
+      <section class="section alt" id="team" aria-labelledby="team-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Team Leadership</span>
+            </p>
+            <h2 id="team-title">قيادة الفريق</h2>
+          </header>
+          <article class="leader">
+          
+            <img
+             src="assets/images/hussein.png"
+             alt="Hussein Adel Al-Sahari"
+            class="leader-image">
+            </figure>
+            <div class="leader-info">
+              <p class="role" lang="en">FOUNDER &amp; TEAM LEADER</p>
+              <h3>حسين عادل السحاري</h3>
+              <p class="name-en" lang="en">Hussein Adel Al-Sahari</p>
+              <ul class="leader-facts">
+                <li>Founder &amp; Team Leader</li>
+                <li>Software Engineering</li>
+              </ul>
+              <blockquote>
+                <p>
+                  مهتم بهندسة البرمجيات وتطوير الأنظمة والحلول الرقمية، وأسعى
+                  إلى تحويل الأفكار إلى مشاريع تقنية عملية. أقود فريق HEXORA
+                  Technology الذي يجمع تخصصات تقنية متعددة، بهدف بناء حلول
+                  مبتكرة تجمع بين البرمجيات والأمن السيبراني والبيانات والذكاء
+                  الاصطناعي.
+                </p>
+              </blockquote>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- F. المهارات التقنية -->
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Hussein Adel Al-Sahari</span>
+            </p>
+            <h2 id="skills-title" lang="en">Technical Expertise</h2>
+            <p>تنوّع المهارات التقنية لقائد الفريق.</p>
+          </header>
+          <div class="skills-grid">
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-layers" /></svg
+              ></span>
+              <h3>Software Engineering</h3>
+              <p>هندسة البرمجيات وتصميم الأنظمة.</p>
+            </article>
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-globe" /></svg
+              ></span>
+              <h3>Web Development</h3>
+              <p>تطوير الويب باستخدام HTML وCSS.</p>
+            </article>
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-terminal" /></svg
+              ></span>
+              <h3>Programming</h3>
+              <p>البرمجة وتطوير الحلول البرمجية.</p>
+            </article>
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-network" /></svg
+              ></span>
+              <h3>Cybersecurity &amp; Networking</h3>
+              <p>الأمن السيبراني والشبكات.</p>
+            </article>
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-database" /></svg
+              ></span>
+              <h3>Database Management</h3>
+              <p>قواعد البيانات وإدارة البيانات.</p>
+            </article>
+            <article class="card skill">
+              <span class="icon-tile"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-monitor" /></svg
+              ></span>
+              <h3>Systems Administration</h3>
+              <p>
+                إدارة أنظمة <code>Linux</code> و<code>Windows Server</code>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. الأدوات والتقنيات -->
+      <section class="section alt" id="tools" aria-labelledby="tools-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Tools &amp; Technologies</span>
+            </p>
+            <h2 id="tools-title">الأدوات والبيئات التقنية</h2>
+            <p>الأدوات والبيئات التي تعامل معها قائد الفريق.</p>
+          </header>
+          <ul class="tools-grid">
+            <li class="card tool">
+              <a
+                href="https://code.visualstudio.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-code" /></svg></span
+                ><strong>Visual Studio Code</strong
+                ><small>محرر الشيفرة</small></a
+              >
+            </li>
+            <li class="card tool">
+              <a
+                href="https://git-scm.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-branch" /></svg></span
+                ><strong>Git</strong><small>التحكم بالإصدارات</small></a
+              >
+            </li>
+            <li class="card tool">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-merge" /></svg></span
+                ><strong>GitHub</strong><small>استضافة المشاريع</small></a
+              >
+            </li>
+            <li class="card tool">
+              <a
+                href="https://www.vmware.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-box" /></svg></span
+                ><strong>VMware</strong><small>الأنظمة الافتراضية</small></a
+              >
+            </li>
+            <li class="card tool">
+              <a
+                href="https://www.kali.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-terminal" /></svg></span
+                ><strong>Kali Linux</strong
+                ><small>بيئة الأمن السيبراني</small></a
+              >
+            </li>
+            <li class="card tool">
+              <a
+                href="https://www.microsoft.com/en-us/windows-server"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-server" /></svg></span
+                ><strong>Windows Server</strong
+                ><small>نظام تشغيل الخوادم</small></a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- H. المشاريع المميزة -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Featured Projects</span>
+            </p>
+            <h2 id="projects-title">
+              مشاريع <span class="chrome-text">HEXORA</span>
+            </h2>
+            <p>أعمال فعلية للفريق، بلقطات شاشة حقيقية من الأنظمة.</p>
+          </header>
+
+          <article class="card project" id="cyro">
+            <div class="project-media">
+              <figure class="frame">
+                <img
+                  src="assets/images/cyro/cyro-geographic-map.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="واجهة الخريطة الجغرافية في منصة CYRO: خريطة للعالم مع تفاصيل الخادم المحدد"
+                />
+                <figcaption>CYRO — الخريطة الجغرافية</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <p class="index">PROJECT 01</p>
+              <h3>CYRO</h3>
+              <p class="full-name" lang="en">
+                Cybersecurity &amp; Network Defense Platform
+              </p>
+              <p>
+                منصة للأمن السيبراني والدفاع الرقمي تهدف إلى مراقبة الأنظمة
+                والشبكات، وإدارة الخوادم والأجهزة، وتحليل المخاطر الأمنية،
+                وتوفير أدوات للمراقبة والتحكم.
+              </p>
+              <div class="meta">
+                <span class="badge live">Running Platform</span>
+                <span class="tags"
+                  ><span class="tag">Cybersecurity</span
+                  ><span class="tag">Network Defense</span></span
+                >
+              </div>
+              <a class="link-more" href="pages/cyro.html"
+                >تفاصيل المشروع
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+          </article>
+
+          <article class="card project" id="uniflow">
+            <div class="project-media">
+              <figure class="frame">
+                <img
+                  src="assets/images/uniflow/uniflow-student-dashboard.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="لوحة تحكم الطالب في نظام UniFlow: اختصارات الجدول والمقررات والدرجات والحضور"
+                />
+                <figcaption>UniFlow — لوحة تحكم الطالب</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <p class="index">PROJECT 02</p>
+              <h3>UniFlow</h3>
+              <p class="full-name" lang="en">
+                Smart University Management System
+              </p>
+              <p>
+                نظام ذكي لإدارة العمليات والخدمات الجامعية، يهدف إلى جمع الطلاب
+                وأعضاء هيئة التدريس والإدارة في منصة موحدة تسهل الوصول إلى
+                الخدمات والمعلومات الأكاديمية.
+              </p>
+              <div class="meta">
+                <span class="badge">Graduation Project – In Development</span>
+                <span class="tags"
+                  ><span class="tag">University Management</span
+                  ><span class="tag">Smart Services</span></span
+                >
+              </div>
+              <a class="link-more" href="pages/uniflow.html"
+                >تفاصيل المشروع
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+          </article>
+
+          <h3 class="table-title">مقارنة سريعة بين المشروعين</h3>
+          <div class="table-wrap">
+            <table>
+              <caption>
+                اللقطات المعروضة هي المتوفرة حاليًا من الأنظمة الفعلية.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">المشروع</th>
+                  <th scope="col">المجال</th>
+                  <th scope="col">الحالة</th>
+                  <th scope="col">لقطات الواجهات</th>
+                  <th scope="col">التفاصيل</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">CYRO</th>
+                  <td>الأمن السيبراني والدفاع الرقمي</td>
+                  <td>منصة تعمل</td>
+                  <td>الخريطة الجغرافية، إدارة الشبكة والتحكم</td>
+                  <td><a class="link-more" href="pages/cyro.html">عرض</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">UniFlow</th>
+                  <td>إدارة الخدمات الجامعية</td>
+                  <td>مشروع تخرج قيد التطوير</td>
+                  <td>لوحة الطالب، لوحة عضو هيئة التدريس</td>
+                  <td>
+                    <a class="link-more" href="pages/uniflow.html">عرض</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. معرض الوسائط -->
+      <section class="section alt" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">
+              <span lang="en" dir="ltr">Media Gallery</span>
+            </p>
+            <h2 id="gallery-title">معرض الأعمال</h2>
+            <p>
+              لقطات حقيقية من واجهات مشاريع الفريق. اضغط على أي صورة لعرضها
+              بحجمها الكامل.
+            </p>
+          </header>
+          <div class="gallery-grid">
+            <figure>
+              <a
+                href="assets/images/cyro/cyro-network-control.webp"
+                target="_blank"
+                rel="noopener"
+                aria-label="فتح صورة إدارة الشبكة والتحكم بالحجم الكامل"
+              >
+                <img
+                  src="assets/images/cyro/cyro-network-control.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="واجهة إدارة الشبكة والتحكم في CYRO: اكتشاف أجهزة الشبكة المحلية وجدول الأجهزة"
+                />
+              </a>
+              <figcaption><span>CYRO</span>إدارة الشبكة والتحكم</figcaption>
+            </figure>
+            <figure>
+              <a
+                href="assets/images/uniflow/uniflow-doctor-dashboard.webp"
+                target="_blank"
+                rel="noopener"
+                aria-label="فتح صورة لوحة عضو هيئة التدريس بالحجم الكامل"
+              >
+                <img
+                  src="assets/images/uniflow/uniflow-doctor-dashboard.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="لوحة عضو هيئة التدريس في UniFlow: عدد المقررات والطلاب والمحاضرة القادمة"
+                />
+              </a>
+              <figcaption><span>UniFlow</span>لوحة عضو هيئة التدريس</figcaption>
+            </figure>
+            <figure>
+              <a
+                href="assets/images/cyro/cyro-geographic-map.webp"
+                target="_blank"
+                rel="noopener"
+                aria-label="فتح صورة الخريطة الجغرافية بالحجم الكامل"
+              >
+                <img
+                  src="assets/images/cyro/cyro-geographic-map.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="الخريطة الجغرافية الحية لمراقبة الخوادم في CYRO"
+                />
+              </a>
+              <figcaption><span>CYRO</span>الخريطة الجغرافية</figcaption>
+            </figure>
+            <figure>
+              <a
+                href="assets/images/uniflow/uniflow-student-dashboard.webp"
+                target="_blank"
+                rel="noopener"
+                aria-label="فتح صورة لوحة الطالب بالحجم الكامل"
+              >
+                <img
+                  src="assets/images/uniflow/uniflow-student-dashboard.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="لوحة تحكم الطالب في UniFlow مع الإشعارات ومحاضرات اليوم"
+                />
+              </a>
+              <figcaption><span>UniFlow</span>لوحة تحكم الطالب</figcaption>
+            </figure>
+          </div>
+          <!-- فيديو/صوت: أضف عنصر <video controls> هنا عند توفر ملف حقيقي في assets/videos/ -->
+        </div>
+      </section>
+
+      <!-- J. منهجية العمل -->
+      <section class="section" id="workflow" aria-labelledby="workflow-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow"><span lang="en" dir="ltr">Our Workflow</span></p>
+            <h2 id="workflow-title">كيف نعمل في HEXORA</h2>
+          </header>
+          <ol class="workflow">
+            <li>
+              <strong>Idea &amp; Research</strong><span>الفكرة والبحث</span>
+            </li>
+            <li>
+              <strong>Analysis &amp; Planning</strong
+              ><span>التحليل والتخطيط</span>
+            </li>
+            <li>
+              <strong>UI/UX Design</strong
+              ><span>تصميم تجربة وواجهة المستخدم</span>
+            </li>
+            <li><strong>Development</strong><span>التطوير والبرمجة</span></li>
+            <li>
+              <strong>Testing &amp; Evaluation</strong
+              ><span>الاختبار والتقييم</span>
+            </li>
+            <li>
+              <strong>Deployment &amp; Improvement</strong
+              ><span>الإطلاق والتحسين</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- K. تواصل معنا -->
+      <section class="section alt" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow"><span lang="en" dir="ltr">Contact Us</span></p>
+            <h2 id="contact-title">تواصل معنا</h2>
+            <p>أرسل استفسارك أو فكرتك، ويسعدنا الاطلاع عليها.</p>
+          </header>
+          <div class="contact-grid">
+            <form class="card contact-form" action="#contact" method="get">
+              <div class="field">
+                <label for="name">Full Name — الاسم الكامل</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="اكتب اسمك"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="email">Email Address — البريد الإلكتروني</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="name@example.com"
+                  autocomplete="email"
+                  dir="ltr"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="subject">Subject — الموضوع</label>
+                <input
+                  id="subject"
+                  name="subject"
+                  type="text"
+                  placeholder="موضوع الرسالة"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="type">Inquiry Type — نوع الاستفسار</label>
+                <select id="type" name="type" required>
+                  <option value="" disabled selected>اختر نوع الاستفسار</option>
+                  <option value="general">استفسار عام</option>
+                  <option value="collab">تعاون أو شراكة</option>
+                  <option value="cyro">عن مشروع CYRO</option>
+                  <option value="uniflow">عن مشروع UniFlow</option>
+                  <option value="feedback">ملاحظات واقتراحات</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Message — الرسالة</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="اكتب رسالتك هنا…"
+                  minlength="10"
+                  required
+                ></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                <svg class="ico" aria-hidden="true"><use href="#i-mail" /></svg
+                >إرسال الرسالة
+              </button>
+            </form>
+            <aside class="contact-aside" aria-labelledby="note-title">
+              <h3 id="note-title">
+                <span class="icon-tile"
+                  ><svg class="ico" aria-hidden="true">
+                    <use href="#i-shield" /></svg></span
+                >ملاحظة
+              </h3>
+              <p>
+                هذا النموذج واجهة عرض مبنية بـ HTML وCSS فقط، وهو غير مربوط
+                بخدمة خلفية بعد، لذلك
+                <strong>لا تُرسَل الرسائل فعليًا</strong> إلى الفريق حاليًا.
+              </p>
+              <small
+                >سيتم تفعيل الإرسال عند ربط النموذج بخدمة استقبال مناسبة.</small
+              >
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- L. التذييل -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a
+            class="brand"
+            href="#home"
+            aria-label="HEXORA Technology — أعلى الصفحة"
+          >
+            <svg class="brand-mark" aria-hidden="true" viewBox="0 0 100 100">
+              <use href="#logo" />
+            </svg>
+            <span class="brand-text"
+              ><strong>HEXORA</strong><small lang="en">TECHNOLOGY</small></span
+            >
+          </a>
+          <p>
+            فريق تقني متعدد التخصصات يبني حلولًا رقمية مبتكرة تجمع بين البرمجيات
+            والأمن السيبراني والبيانات والذكاء الاصطناعي.
+          </p>
+          <p class="slogan" lang="en" dir="ltr">
+            <span>WE BUILD.</span> <span>WE SECURE.</span>
+            <span>WE INNOVATE.</span>
+          </p>
+        </div>
+        <nav aria-label="روابط التذييل">
+          <h2>روابط سريعة</h2>
+          <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#specializations">التخصصات</a></li>
+            <li><a href="#team">الفريق</a></li>
+            <li><a href="#skills">المهارات</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#gallery">معرض الأعمال</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>مجالات الفريق</h2>
+          <ul>
+            <li>Software Engineering</li>
+            <li>Information Technology</li>
+            <li>Cybersecurity</li>
+            <li>Data Science</li>
+            <li>Artificial Intelligence</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <small
+          >© <time datetime="2026">2026</time> HEXORA Technology. All Rights
+          Reserved.</small
+        >
+      </div>
+    </footer>
+  </body>
+</html>
