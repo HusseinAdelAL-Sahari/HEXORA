@@ -11,7 +11,7 @@ pages/uniflow.html, uniflow-en.html  تفاصيل UniFlow
 404.html  robots.txt  .nojekyll       ملفات النشر
 CODE-SUMMARY.md                      ملخص الكود للمراجعة
 assets/images/      logo/  cyro/  uniflow/
-assets/fonts/       Baloo Bhaijaan 2
+assets/fonts/       Noto Sans Arabic
 assets/videos/      (فارغ: أضف فيديوهات حقيقية عند توفرها)
 ```
 افتح `index.html` مباشرة في المتصفح؛ لا حاجة لخادم.
@@ -23,7 +23,6 @@ assets/videos/      (فارغ: أضف فيديوهات حقيقية عند تو�
 | لقطة مركز العمليات SOC | `assets/images/cyro/cyro-soc.webp` |
 | لقطة تسجيل الدخول UniFlow | `assets/images/uniflow/uniflow-login.webp` |
 | لقطة الخدمات الأكاديمية / خريطة الحرم | `assets/images/uniflow/` |
-| صورة حسين الشخصية | `assets/images/team/hussein.jpg` (التعليق في قسم الفريق يوضح الاستبدال) |
 | فيديو/صوت | `assets/videos/` ثم أضف `<video controls>` في قسم المعرض |
 
 أماكن الإضافة موسومة بتعليقات HTML داخل الصفحات. كما يمكن استبدال أيقونات الأدوات بشعاراتها الرسمية.
@@ -43,3 +42,9 @@ assets/videos/      (فارغ: أضف فيديوهات حقيقية عند تو�
 - أضف صورة حسين الشخصية واللقطات الناقصة (الجدول أعلاه).
 - لتفعيل نموذج التواصل اربطه بخدمة استقبال نماذج (لا تحتاج JavaScript) وضع رابطها في `action`.
 - بعد معرفة الدومين النهائي أضف `sitemap.xml` ووسمي `canonical` و`og:image` بروابط مطلقة.
+
+## الخطوط
+- **النص والواجهة:** Noto Sans Arabic (عربي + لاتيني) للنص والعناوين.
+- عائلة واحدة للعناوين والنص لتناسق الشكل.
+- كلها مستضافة محليًا بصيغة woff2 (276KB تقريبًا) وبدون طلبات خارجية.
+- لتغيير الخطوط عدّل `--font` و`--font-display` في أعلى `style.css`.

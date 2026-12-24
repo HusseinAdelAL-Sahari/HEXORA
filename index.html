@@ -30,6 +30,8 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
     <!-- أيقونات SVG مضمّنة (بدون JavaScript) -->
     <svg class="sprite" aria-hidden="true" focusable="false">
       <defs>
@@ -178,7 +180,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <!-- B. الواجهة الرئيسية -->
       <section class="hero" id="home" aria-labelledby="hero-title">
         <div class="container hero-grid">
@@ -210,6 +212,7 @@
               ></a>
               <a class="btn btn-ghost" href="#team">تعرف على الفريق</a>
             </div>
+          
           </div>
           <div class="hero-visual">
             <div class="emblem" aria-hidden="true">
@@ -229,7 +232,11 @@
       </section>
 
       <!-- C. من نحن -->
-      <section class="section alt" id="about" aria-labelledby="about-title">
+      <section
+        class="section band-steel"
+        id="about"
+        aria-labelledby="about-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">About HEXORA</span></p>
@@ -337,7 +344,7 @@
 
       <!-- D. التخصصات -->
       <section
-        class="section"
+        class="section band-deep"
         id="specializations"
         aria-labelledby="spec-title"
       >
@@ -412,7 +419,11 @@
       </section>
 
       <!-- E. قيادة الفريق -->
-      <section class="section alt" id="team" aria-labelledby="team-title">
+      <section
+        class="section band-steel"
+        id="team"
+        aria-labelledby="team-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -421,18 +432,24 @@
             <h2 id="team-title">قيادة الفريق</h2>
           </header>
           <article class="leader">
-          
-            <img
-             src="assets/images/hussein.webp"
-             alt="Hussein Adel Al-Sahari"
-            class="leader-image">
+            <figure class="avatar">
+              <div class="hex">
+                <span
+                  ><img
+                    src="assets/images/team/hussein-compressed.webp"
+                    width="900"
+                    height="900"
+                    decoding="async"
+                    alt="صورة شخصية لحسين عادل السحاري، قائد فريق HEXORA Technology"
+                /></span>
+              </div>
             </figure>
             <div class="leader-info">
               <p class="role" lang="en">FOUNDER &amp; TEAM LEADER</p>
-              <h3>حسين عادل السحاري</h3>
-              <p class="name-en" lang="en">Hussein Adel Al-Sahari</p>
+              <h3>المهندس/ حسين عادل</h3>
+              <p class="name-en" lang="en">Emg.Hussein Adel Al-Sahari</p>
               <ul class="leader-facts">
-                <li>Founder &amp; Team Leader</li>
+               <li>المؤسس & قائد الفريق</li>
                 <li>Software Engineering</li>
               </ul>
               <blockquote>
@@ -450,7 +467,11 @@
       </section>
 
       <!-- F. المهارات التقنية -->
-      <section class="section" id="skills" aria-labelledby="skills-title">
+      <section
+        class="section band-light"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -515,7 +536,11 @@
       </section>
 
       <!-- G. الأدوات والتقنيات -->
-      <section class="section alt" id="tools" aria-labelledby="tools-title">
+      <section
+        class="section band-deep"
+        id="tools"
+        aria-labelledby="tools-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -599,7 +624,11 @@
       </section>
 
       <!-- H. المشاريع المميزة -->
-      <section class="section" id="projects" aria-labelledby="projects-title">
+      <section
+        class="section band-base"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -615,14 +644,25 @@
             <div class="project-media">
               <figure class="frame">
                 <img
-                  src="assets/images/cyro/cyro-geographic-map.webp"
+                  src="assets/images/cyro/cyro-home.webp"
                   width="1920"
                   height="1080"
                   loading="lazy"
                   decoding="async"
-                  alt="واجهة الخريطة الجغرافية في منصة CYRO: خريطة للعالم مع تفاصيل الخادم المحدد"
+                  alt="واجهة الصفحة الرئيسية لمنصة CYRO: ترحيب وأزرار لبدء تحدي أسئلة وفحص رابط، وقائمة أدوات الحماية على الجانب"
                 />
-                <figcaption>CYRO — الخريطة الجغرافية</figcaption>
+                <figcaption>CYRO — الصفحة الرئيسية التوعوية</figcaption>
+              </figure>
+              <figure class="frame peek">
+                <img
+                  src="assets/images/cyro/cyro-network-control.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="إدارة الشبكة والتحكم في CYRO: اكتشاف أجهزة الشبكة المحلية وجدول الأجهزة"
+                />
+                <figcaption>CYRO — إدارة الشبكة والتحكم</figcaption>
               </figure>
             </div>
             <div class="project-body">
@@ -663,6 +703,17 @@
                 />
                 <figcaption>UniFlow — لوحة تحكم الطالب</figcaption>
               </figure>
+              <figure class="frame peek">
+                <img
+                  src="assets/images/uniflow/uniflow-doctor-dashboard.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="لوحة عضو هيئة التدريس في UniFlow: عدد المقررات والطلاب والمحاضرة القادمة"
+                />
+                <figcaption>UniFlow — لوحة عضو هيئة التدريس</figcaption>
+              </figure>
             </div>
             <div class="project-body">
               <p class="index">PROJECT 02</p>
@@ -689,7 +740,103 @@
             </div>
           </article>
 
-          <h3 class="table-title">مقارنة سريعة بين المشروعين</h3>
+          <h3 class="more-title">مشاريع أخرى</h3>
+          <p class="more-note">
+            تصاميم واجهات ويب من أعمال حسين عادل، تُعرض بلقطات شاشة حقيقية.
+          </p>
+          <div class="mini-grid">
+            <article class="card mini">
+              <figure class="frame">
+                <a
+                  href="assets/images/samples/admin-dashboard.webp"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="عرض الصورة — Admin Dashboard"
+                  ><img
+                    src="assets/images/samples/admin-dashboard.webp"
+                    width="1920"
+                    height="1080"
+                    loading="lazy"
+                    decoding="async"
+                    alt="واجهة لوحة تحكم إدارية: قائمة جانبية وبطاقات إحصائية وجدول منتجات"
+                /></a>
+              </figure>
+              <div class="mini-body">
+                <p class="index">PROJECT 03</p>
+                <h4>Admin Dashboard</h4>
+                <p class="full-name" lang="en">Dashboard Interface Design</p>
+                <p>
+                  واجهة لوحة تحكم إدارية بقائمة جانبية (لوحة التحكم، العملاء،
+                  المنتجات، الرسوم البيانية، المنشورات، المفضلة، الإعدادات)،
+                  وبطاقات إحصائية، وجدول منتجات بحالات ملونة.
+                </p>
+                <p class="tags">
+                  <span class="tag">Web Design</span
+                  ><span class="tag">Dashboard UI</span>
+                </p>
+                
+              </div>
+            </article>
+            <article class="card mini">
+              <figure class="frame">
+               <img
+                    src="assets/images/samples/avtaer-landing.webp"
+                    width="1920"
+                    height="1080"
+                    loading="lazy"
+                    decoding="async"
+                    alt="صفحة هبوط بعنوان AVTAER فوق صورة خلفية مع قائمة تنقل وزر"
+                />
+              </figure>
+              <div class="mini-body">
+                <p class="index">PROJECT 04</p>
+                <h4>AVTAER</h4>
+                <p class="full-name" lang="en">Landing Page Design</p>
+                <p>
+                  صفحة هبوط بخلفية صورة كاملة، وقائمة تنقل علوية، وعنوان رئيسي
+                  مع نص تعريفي وزر.
+                </p>
+                <p class="tags">
+                  <span class="tag">Web Design</span
+                  ><span class="tag">Landing Page</span>
+                </p>
+                
+              </div>
+            </article>
+            <article class="card mini">
+              <figure class="frame">
+                <a
+                  href="assets/images/samples/adidas-landing.webp"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="عرض الصورة — ADIDAS Yemen"
+                  ><img
+                    src="assets/images/samples/adidas-landing.webp"
+                    width="1920"
+                    height="1080"
+                    loading="lazy"
+                    decoding="async"
+                    alt="صفحة هبوط لحذاء رياضي بعنوان ADIDAS YEMEN RUNNING SHOES"
+                /></a>
+              </figure>
+              <div class="mini-body">
+                <p class="index">PROJECT 05</p>
+                <h4>ADIDAS Yemen</h4>
+                <p class="full-name" lang="en">Product Landing Page Design</p>
+                <p>
+                  صفحة هبوط لمنتج حذاء رياضي: شريط تنقل، وعنوان ووصف، وصورة
+                  المنتج فوق دائرة حمراء كبيرة.
+                </p>
+                <p class="tags">
+                  <span class="tag">Web Design</span
+                  ><span class="tag">Landing Page</span>
+                </p>
+                
+              </div>
+            </article>
+          </div>
+
+          <h3 class="table-title">مقارنة سريعة بين المشاريع</h3>
           <div class="table-wrap">
             <table>
               <caption>
@@ -701,7 +848,7 @@
                   <th scope="col">المجال</th>
                   <th scope="col">الحالة</th>
                   <th scope="col">لقطات الواجهات</th>
-                  <th scope="col">التفاصيل</th>
+                 
                 </tr>
               </thead>
               <tbody>
@@ -709,17 +856,39 @@
                   <th scope="row">CYRO</th>
                   <td>الأمن السيبراني والدفاع الرقمي</td>
                   <td>منصة تعمل</td>
-                  <td>الخريطة الجغرافية، إدارة الشبكة والتحكم</td>
-                  <td><a class="link-more" href="pages/cyro.html">عرض</a></td>
+                  <td>
+                    الصفحة الرئيسية، الخريطة الجغرافية، إدارة الشبكة والتحكم
+                  </td>
+                  
                 </tr>
                 <tr>
                   <th scope="row">UniFlow</th>
                   <td>إدارة الخدمات الجامعية</td>
                   <td>مشروع تخرج قيد التطوير</td>
                   <td>لوحة الطالب، لوحة عضو هيئة التدريس</td>
-                  <td>
-                    <a class="link-more" href="pages/uniflow.html">عرض</a>
-                  </td>
+                  
+                </tr>
+
+                <tr>
+                  <th scope="row">AVTAER</th>
+                  <td>تصميم صفحات ويب</td>
+                  <td>مشروع تصميم</td>
+                  <td>صفحة هبوط</td>
+                  
+                </tr>
+                <tr>
+                  <th scope="row">Admin Dashboard</th>
+                  <td>تصميم واجهات ويب</td>
+                  <td>مشروع تصميم</td>
+                  <td>لوحة تحكم إدارية</td>
+                
+                </tr>
+                <tr>
+                  <th scope="row">ADIDAS Yemen</th>
+                  <td>تصميم صفحات ويب</td>
+                  <td>مشروع تصميم</td>
+                  <td>صفحة هبوط لمنتج</td>
+                 
                 </tr>
               </tbody>
             </table>
@@ -728,7 +897,11 @@
       </section>
 
       <!-- I. معرض الوسائط -->
-      <section class="section alt" id="gallery" aria-labelledby="gallery-title">
+      <section
+        class="section band-steel"
+        id="gallery"
+        aria-labelledby="gallery-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -741,25 +914,25 @@
             </p>
           </header>
           <div class="gallery-grid">
-            <figure>
+            <figure class="g-wide">
               <a
-                href="assets/images/cyro/cyro-network-control.webp"
+                href="assets/images/cyro/cyro-home.webp"
                 target="_blank"
                 rel="noopener"
-                aria-label="فتح صورة إدارة الشبكة والتحكم بالحجم الكامل"
+                aria-label="فتح صورة الصفحة الرئيسية لـ CYRO بالحجم الكامل"
               >
                 <img
-                  src="assets/images/cyro/cyro-network-control.webp"
+                  src="assets/images/cyro/cyro-home.webp"
                   width="1920"
                   height="1080"
                   loading="lazy"
                   decoding="async"
-                  alt="واجهة إدارة الشبكة والتحكم في CYRO: اكتشاف أجهزة الشبكة المحلية وجدول الأجهزة"
+                  alt="الصفحة الرئيسية لمنصة CYRO: ترحيب وأدوات حماية وتحدي أسئلة"
                 />
               </a>
-              <figcaption><span>CYRO</span>إدارة الشبكة والتحكم</figcaption>
+              <figcaption><span>CYRO</span>الصفحة الرئيسية التوعوية</figcaption>
             </figure>
-            <figure>
+            <figure class="g-narrow">
               <a
                 href="assets/images/uniflow/uniflow-doctor-dashboard.webp"
                 target="_blank"
@@ -777,7 +950,25 @@
               </a>
               <figcaption><span>UniFlow</span>لوحة عضو هيئة التدريس</figcaption>
             </figure>
-            <figure>
+            <figure class="g-narrow">
+              <a
+                href="assets/images/cyro/cyro-network-control.webp"
+                target="_blank"
+                rel="noopener"
+                aria-label="فتح صورة إدارة الشبكة والتحكم بالحجم الكامل"
+              >
+                <img
+                  src="assets/images/cyro/cyro-network-control.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="واجهة إدارة الشبكة والتحكم في CYRO: اكتشاف أجهزة الشبكة المحلية وجدول الأجهزة"
+                />
+              </a>
+              <figcaption><span>CYRO</span>إدارة الشبكة والتحكم</figcaption>
+            </figure>
+            <figure class="g-narrow">
               <a
                 href="assets/images/cyro/cyro-geographic-map.webp"
                 target="_blank"
@@ -795,7 +986,7 @@
               </a>
               <figcaption><span>CYRO</span>الخريطة الجغرافية</figcaption>
             </figure>
-            <figure>
+            <figure class="g-narrow">
               <a
                 href="assets/images/uniflow/uniflow-student-dashboard.webp"
                 target="_blank"
@@ -813,13 +1004,56 @@
               </a>
               <figcaption><span>UniFlow</span>لوحة تحكم الطالب</figcaption>
             </figure>
+            <figure>
+              
+                <img
+                  src="assets/images/samples/admin-dashboard.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="واجهة لوحة تحكم إدارية: قائمة جانبية وبطاقات إحصائية وجدول منتجات"
+                />
+              </a>
+              <figcaption><span>Web UI</span>لوحة تحكم إدارية</figcaption>
+            </figure>
+            <figure>
+          
+                <img
+                  src="assets/images/samples/avtaer-landing.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="صفحة هبوط بعنوان AVTAER فوق صورة خلفية مع قائمة تنقل وزر"
+                />
+              </a>
+              <figcaption><span>AVTAER</span>صفحة هبوط</figcaption>
+            </figure>
+            <figure>
+              
+                <img
+                  src="assets/images/samples/adidas-landing.webp"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                  alt="صفحة هبوط لحذاء رياضي بعنوان ADIDAS YEMEN RUNNING SHOES"
+                />
+              </a>
+              <figcaption><span>ADIDAS</span>صفحة هبوط لمنتج</figcaption>
+            </figure>
           </div>
           <!-- فيديو/صوت: أضف عنصر <video controls> هنا عند توفر ملف حقيقي في assets/videos/ -->
         </div>
       </section>
 
       <!-- J. منهجية العمل -->
-      <section class="section" id="workflow" aria-labelledby="workflow-title">
+      <section
+        class="section band-light"
+        id="workflow"
+        aria-labelledby="workflow-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">Our Workflow</span></p>
@@ -851,7 +1085,11 @@
       </section>
 
       <!-- K. تواصل معنا -->
-      <section class="section alt" id="contact" aria-labelledby="contact-title">
+      <section
+        class="section band-steel"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">Contact Us</span></p>
