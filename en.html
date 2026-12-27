@@ -30,8 +30,6 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
     <!-- Inline SVG icons (no JavaScript) -->
     <svg class="sprite" aria-hidden="true" focusable="false">
       <defs>
@@ -130,7 +128,7 @@
       </symbol>
     </svg>
 
-    <!-- A. Header &amp; navigation -->
+    <!-- A. Header & navigation -->
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#home" aria-label="HEXORA Technology — Home">
@@ -180,7 +178,7 @@
       </div>
     </header>
 
-    <main id="main">
+    <main>
       <!-- B. Hero -->
       <section class="hero" id="home" aria-labelledby="hero-title">
         <div class="container hero-grid">
@@ -210,7 +208,6 @@
               ></a>
               <a class="btn btn-ghost" href="#team">Meet the team</a>
             </div>
-            
           </div>
           <div class="hero-visual">
             <div class="emblem" aria-hidden="true">
@@ -230,11 +227,7 @@
       </section>
 
       <!-- C. About -->
-      <section
-        class="section band-steel"
-        id="about"
-        aria-labelledby="about-title"
-      >
+      <section class="section alt" id="about" aria-labelledby="about-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">About HEXORA</span></p>
@@ -347,7 +340,7 @@
 
       <!-- D. Specializations -->
       <section
-        class="section band-deep"
+        class="section"
         id="specializations"
         aria-labelledby="spec-title"
       >
@@ -422,11 +415,7 @@
       </section>
 
       <!-- E. Team leadership -->
-      <section
-        class="section band-steel"
-        id="team"
-        aria-labelledby="team-title"
-      >
+      <section class="section alt" id="team" aria-labelledby="team-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -435,24 +424,20 @@
             <h2 id="team-title">Team Leadership</h2>
           </header>
           <article class="leader">
-            <figure class="avatar">
-              <div class="hex">
-                <span
-                  ><img
-                    src="assets/images/team/hussein-compressed.webp"
-                    width="900"
-                    height="900"
-                    decoding="async"
-                    alt="Portrait of Hussein Adel Al-Sahari, HEXORA Technology team leader"
-                /></span>
-              </div>
+            <!-- To add a real profile photo: replace the monogram below with <img src="assets/images/team/hussein.jpg" alt="Hussein Adel Al-Sahari"> -->
+           
+            
+              <img
+                src="assets/images/hussein.webp"
+                alt="Hussein Adel Al-Sahari"
+                class="leader-image"
+              />
             </figure>
             <div class="leader-info">
-              <p class="role" lang="en">FOUNDER &amp; TEAM LEADER</p>
+              <p class="role" lang="en">CEO &amp; FOUNDER</p>
               <h3>Hussein Adel Al-Sahari</h3>
-             
               <ul class="leader-facts">
-                <li>Founder &amp; Team Leader</li>
+                <li> Technology Leadership</li>
                 <li>Software Engineering</li>
               </ul>
               <blockquote>
@@ -471,11 +456,7 @@
       </section>
 
       <!-- F. Technical expertise -->
-      <section
-        class="section band-light"
-        id="skills"
-        aria-labelledby="skills-title"
-      >
+      <section class="section" id="skills" aria-labelledby="skills-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -539,18 +520,14 @@
         </div>
       </section>
 
-      <!-- G. Tools &amp; technologies -->
-      <section
-        class="section band-deep"
-        id="tools"
-        aria-labelledby="tools-title"
-      >
+      <!-- G. Tools & technologies -->
+      <section class="section alt" id="tools" aria-labelledby="tools-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
               <span lang="en" dir="ltr">Tools &amp; Technologies</span>
             </p>
-            <h2 id="tools-title">Tools &amp; Environments</h2>
+            <h2 id="tools-title">Tools & Environments</h2>
             <p>The tools and environments the team leader has worked with.</p>
           </header>
           <ul class="tools-grid">
@@ -628,11 +605,7 @@
       </section>
 
       <!-- H. Featured projects -->
-      <section
-        class="section band-base"
-        id="projects"
-        aria-labelledby="projects-title"
-      >
+      <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -650,25 +623,14 @@
             <div class="project-media">
               <figure class="frame">
                 <img
-                  src="assets/images/cyro/cyro-home.webp"
+                  src="assets/images/cyro/cyro-geographic-map.webp"
                   width="1920"
                   height="1080"
                   loading="lazy"
                   decoding="async"
-                  alt="CYRO home screen: a welcome message, buttons to start a quiz challenge and check a link, and the protection tools menu on the side"
+                  alt="CYRO geographic map screen: a world map with details of the selected server"
                 />
-                <figcaption>CYRO — Awareness Home Page</figcaption>
-              </figure>
-              <figure class="frame peek">
-                <img
-                  src="assets/images/cyro/cyro-network-control.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="CYRO network management screen: local network device discovery and device table"
-                />
-                <figcaption>CYRO — Network Management</figcaption>
+                <figcaption>CYRO — Geographic Map</figcaption>
               </figure>
             </div>
             <div class="project-body">
@@ -709,17 +671,6 @@
                 />
                 <figcaption>UniFlow — Student Dashboard</figcaption>
               </figure>
-              <figure class="frame peek">
-                <img
-                  src="assets/images/uniflow/uniflow-doctor-dashboard.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="UniFlow faculty dashboard: number of courses and students, and the next lecture"
-                />
-                <figcaption>UniFlow — Faculty Dashboard</figcaption>
-              </figure>
             </div>
             <div class="project-body">
               <p class="index">PROJECT 02</p>
@@ -747,109 +698,6 @@
             </div>
           </article>
 
-          <h3 class="more-title">Other Projects</h3>
-          <p class="more-note">
-            Web interface designs by Hussein Adel, shown with real screenshots.
-          </p>
-          <div class="mini-grid">
-            <article class="card mini">
-              <figure class="frame">
-                <a
-                  href="assets/images/samples/admin-dashboard.webp"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View screenshot — Admin Dashboard"
-                  ><img
-                    src="assets/images/samples/admin-dashboard.webp"
-                    width="1920"
-                    height="1080"
-                    loading="lazy"
-                    decoding="async"
-                    alt="Admin dashboard interface: sidebar, statistic cards and a products table"
-                /></a>
-              </figure>
-              <div class="mini-body">
-                <p class="index">PROJECT 03</p>
-                <h4>Admin Dashboard</h4>
-                <p class="full-name" lang="en">Dashboard Interface Design</p>
-                <p>
-                  An admin dashboard interface with a sidebar (dashboard,
-                  clients, products, charts, posts, favorite, settings),
-                  statistic cards and a products table with colored status
-                  labels.
-                </p>
-                <p class="tags">
-                  <span class="tag">Web Design</span
-                  ><span class="tag">Dashboard UI</span>
-                </p>
-                
-              </div>
-            </article>
-            <article class="card mini">
-              <figure class="frame">
-                <a
-                  href="assets/images/samples/avtaer-landing.webp"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View screenshot — AVTAER"
-                  ><img
-                    src="assets/images/samples/avtaer-landing.webp"
-                    width="1920"
-                    height="1080"
-                    loading="lazy"
-                    decoding="async"
-                    alt="Landing page titled AVTAER over a background image, with a navigation bar and a button"
-                /></a>
-              </figure>
-              <div class="mini-body">
-                <p class="index">PROJECT 04</p>
-                <h4>AVTAER</h4>
-                <p class="full-name" lang="en">Landing Page Design</p>
-                <p>
-                  A landing page with a full-bleed background image, a top
-                  navigation bar, a main headline with intro text and a button.
-                </p>
-                <p class="tags">
-                  <span class="tag">Web Design</span
-                  ><span class="tag">Landing Page</span>
-                </p>
-                
-              </div>
-            </article>
-            <article class="card mini">
-              <figure class="frame">
-                <a
-                  href="assets/images/samples/adidas-landing.webp"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View screenshot — ADIDAS Yemen"
-                  ><img
-                    src="assets/images/samples/adidas-landing.webp"
-                    width="1920"
-                    height="1080"
-                    loading="lazy"
-                    decoding="async"
-                    alt="Landing page for a running shoe titled ADIDAS YEMEN RUNNING SHOES"
-                /></a>
-              </figure>
-              <div class="mini-body">
-                <p class="index">PROJECT 05</p>
-                <h4>ADIDAS Yemen</h4>
-                <p class="full-name" lang="en">Product Landing Page Design</p>
-                <p>
-                  A landing page for a running shoe: a navigation bar, headline
-                  and description, and the product image over a large red
-                  circle.
-                </p>
-                <p class="tags">
-                  <span class="tag">Web Design</span
-                  ><span class="tag">Landing Page</span>
-                </p>
-                
-              </div>
-            </article>
-          </div>
-
           <h3 class="table-title">Quick comparison</h3>
           <div class="table-wrap">
             <table>
@@ -863,60 +711,70 @@
                   <th scope="col">Field</th>
                   <th scope="col">Status</th>
                   <th scope="col">Screens shown</th>
-                  
+                  <th scope="col">Details</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <th scope="row">CYRO</th>
-                  <td>Cybersecurity &amp; digital defense</td>
+                  <td>Cybersecurity & digital defense</td>
                   <td>Running platform</td>
+                  <td>Geographic map, network management & control</td>
                   <td>
-                    Home page, geographic map, network management &amp; control
+                    <a class="link-more" href="pages/cyro-en.html">View</a>
                   </td>
-                  
                 </tr>
                 <tr>
                   <th scope="row">UniFlow</th>
                   <td>University services management</td>
                   <td>Graduation project, in development</td>
                   <td>Student dashboard, faculty dashboard</td>
-                
-                </tr>
-
-                <tr>
-                  <th scope="row">AVTAER</th>
-                  <td>Web page design</td>
-                  <td>Design project</td>
-                  <td>Landing page</td>
-                  
-                </tr>
-                <tr>
-                  <th scope="row">Admin Dashboard</th>
-                  <td>Web interface design</td>
-                  <td>Design project</td>
-                  <td>Admin dashboard</td>
-                 
-                </tr>
-                <tr>
-                  <th scope="row">ADIDAS Yemen</th>
-                  <td>Web page design</td>
-                  <td>Design project</td>
-                  <td>Product landing page</td>
-                  
+                  <td>
+                    <a class="link-more" href="pages/uniflow-en.html">View</a>
+                  </td>
                 </tr>
               </tbody>
             </table>
+          </div>
+          <h3 class="table-title">Web interface designs</h3>
+          <p>Practice projects designed and built by the team. Select an image to view it full size.</p>
+          <div class="ui-grid">
+            <article class="card ui-card">
+              <a href="assets/images/ui/dashboard.webp" target="_blank" rel="noopener">
+                <img src="assets/images/ui/dashboard.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Admin dashboard" />
+              </a>
+              <div class="ui-body">
+                <h4>Admin dashboard</h4>
+                <p>A dark layout with a sidebar, summary cards and a products table.</p>
+                <span class="tags"><span class="tag">Dashboard</span><span class="tag">Practice project</span></span>
+              </div>
+            </article>
+            <article class="card ui-card">
+              <a href="assets/images/ui/avatar.webp" target="_blank" rel="noopener">
+                <img src="assets/images/ui/avatar.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Avatar film landing page" />
+              </a>
+              <div class="ui-body">
+                <h4>Avatar film landing page</h4>
+                <p>A cinematic full-image layout with a gradient that lifts the title.</p>
+                <span class="tags"><span class="tag">Landing Page</span><span class="tag">Practice project</span></span>
+              </div>
+            </article>
+            <article class="card ui-card">
+              <a href="assets/images/ui/adidas.webp" target="_blank" rel="noopener">
+                <img src="assets/images/ui/adidas.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Adidas product page" />
+              </a>
+              <div class="ui-body">
+                <h4>Adidas product page</h4>
+                <p>A sneaker showcase where a bold red circle leads the eye.</p>
+                <span class="tags"><span class="tag">Product Page</span><span class="tag">Practice project</span></span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- I. Media gallery -->
-      <section
-        class="section band-steel"
-        id="gallery"
-        aria-labelledby="gallery-title"
-      >
+      <section class="section alt" id="gallery" aria-labelledby="gallery-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow">
@@ -929,25 +787,27 @@
             </p>
           </header>
           <div class="gallery-grid">
-            <figure class="g-wide">
+            <figure>
               <a
-                href="assets/images/cyro/cyro-home.webp"
+                href="assets/images/cyro/cyro-network-control.webp"
                 target="_blank"
                 rel="noopener"
-                aria-label="Open the CYRO home screenshot at full size"
+                aria-label="Open the network management screenshot at full size"
               >
                 <img
-                  src="assets/images/cyro/cyro-home.webp"
+                  src="assets/images/cyro/cyro-network-control.webp"
                   width="1920"
                   height="1080"
                   loading="lazy"
                   decoding="async"
-                  alt="CYRO home screen: welcome, protection tools and a quiz challenge"
+                  alt="CYRO network management screen: local network device discovery and device table"
                 />
               </a>
-              <figcaption><span>CYRO</span>Awareness Home Page</figcaption>
+              <figcaption>
+                <span>CYRO</span>Network Management & Control
+              </figcaption>
             </figure>
-            <figure class="g-narrow">
+            <figure>
               <a
                 href="assets/images/uniflow/uniflow-doctor-dashboard.webp"
                 target="_blank"
@@ -965,27 +825,7 @@
               </a>
               <figcaption><span>UniFlow</span>Faculty Dashboard</figcaption>
             </figure>
-            <figure class="g-narrow">
-              <a
-                href="assets/images/cyro/cyro-network-control.webp"
-                target="_blank"
-                rel="noopener"
-                aria-label="Open the network management screenshot at full size"
-              >
-                <img
-                  src="assets/images/cyro/cyro-network-control.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="CYRO network management screen: local network device discovery and device table"
-                />
-              </a>
-              <figcaption>
-                <span>CYRO</span>Network Management &amp; Control
-              </figcaption>
-            </figure>
-            <figure class="g-narrow">
+            <figure>
               <a
                 href="assets/images/cyro/cyro-geographic-map.webp"
                 target="_blank"
@@ -1003,7 +843,7 @@
               </a>
               <figcaption><span>CYRO</span>Geographic Map</figcaption>
             </figure>
-            <figure class="g-narrow">
+            <figure>
               <a
                 href="assets/images/uniflow/uniflow-student-dashboard.webp"
                 target="_blank"
@@ -1021,71 +861,13 @@
               </a>
               <figcaption><span>UniFlow</span>Student Dashboard</figcaption>
             </figure>
-            <figure>
-              <a
-                href="assets/images/samples/admin-dashboard.webp"
-                target="_blank"
-                rel="noopener"
-                aria-label="Open the admin dashboard screenshot at full size"
-              >
-                <img
-                  src="assets/images/samples/admin-dashboard.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="Admin dashboard interface: sidebar, statistic cards and a products table"
-                />
-              </a>
-              <figcaption><span>Web UI</span>Admin Dashboard</figcaption>
-            </figure>
-            <figure>
-              <a
-                href="assets/images/samples/avtaer-landing.webp"
-                target="_blank"
-                rel="noopener"
-                aria-label="Open the AVTAER page screenshot at full size"
-              >
-                <img
-                  src="assets/images/samples/avtaer-landing.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="Landing page titled AVTAER over a background image, with a navigation bar and a button"
-                />
-              </a>
-              <figcaption><span>AVTAER</span>Landing Page</figcaption>
-            </figure>
-            <figure>
-              <a
-                href="assets/images/samples/adidas-landing.webp"
-                target="_blank"
-                rel="noopener"
-                aria-label="Open the ADIDAS page screenshot at full size"
-              >
-                <img
-                  src="assets/images/samples/adidas-landing.webp"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                  decoding="async"
-                  alt="Landing page for a running shoe titled ADIDAS YEMEN RUNNING SHOES"
-                />
-              </a>
-              <figcaption><span>ADIDAS</span>Product Landing Page</figcaption>
-            </figure>
           </div>
           <!-- Video/audio: add a <video controls> element here once a real file exists in assets/videos/ -->
         </div>
       </section>
 
       <!-- J. Workflow -->
-      <section
-        class="section band-light"
-        id="workflow"
-        aria-labelledby="workflow-title"
-      >
+      <section class="section" id="workflow" aria-labelledby="workflow-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">Our Workflow</span></p>
@@ -1120,11 +902,7 @@
       </section>
 
       <!-- K. Contact -->
-      <section
-        class="section band-steel"
-        id="contact"
-        aria-labelledby="contact-title"
-      >
+      <section class="section alt" id="contact" aria-labelledby="contact-title">
         <div class="container">
           <header class="section-head">
             <p class="eyebrow"><span lang="en" dir="ltr">Contact Us</span></p>
@@ -1176,7 +954,7 @@
                   <option value="collab">Collaboration or partnership</option>
                   <option value="cyro">About CYRO</option>
                   <option value="uniflow">About UniFlow</option>
-                  <option value="feedback">Feedback &amp; suggestions</option>
+                  <option value="feedback">Feedback & suggestions</option>
                 </select>
               </div>
               <div class="field full">
